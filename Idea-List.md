@@ -1,0 +1,1 @@
+* Insurance. If your horse is injured/killed, you get a payout.
